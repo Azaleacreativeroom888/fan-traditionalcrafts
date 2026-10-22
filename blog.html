@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ブログ | 工芸帖</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#000;
+  --ink:#16110f;
+  --urushi:#9e1b17;
+  --urushi-deep:#5e0f0d;
+  --urushi-hi:#d9473b;
+  --paper:#eadfd2;
+  --muted:#a89a8c;
+  --font:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--black);color:var(--paper);font-family:var(--font);line-height:1.9;letter-spacing:.04em}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--urushi-hi);outline-offset:4px}
+
+/* header */
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px 32px;padding:20px 5vw;border-bottom:2px solid var(--urushi)}
+.logo{font-size:1.4rem;font-weight:800;letter-spacing:.2em}
+nav ul{list-style:none;display:flex;gap:28px}
+nav a{padding-bottom:2px;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{border-bottom-color:var(--urushi-hi)}
+
+/* page title */
+.page-title{padding:56px 5vw 32px;max-width:640px;margin:0 auto}
+h1{font-size:1.9rem;font-weight:800;letter-spacing:.2em;padding-left:16px;border-left:6px solid var(--urushi)}
+.lead{color:var(--muted);margin:8px 0 0 22px}
+
+/* timeline */
+.timeline{max-width:640px;margin:0 auto 72px;border-left:1px solid #2b2220;border-right:1px solid #2b2220}
+.post{padding:22px 24px;border-bottom:1px solid #2b2220}
+.post:first-child{border-top:1px solid #2b2220}
+.post:hover{background:var(--ink)}
+.post time{display:block;color:var(--urushi-hi);font-size:.9rem;margin-bottom:4px}
+.post p{white-space:pre-wrap;word-break:break-word}
+
+footer{padding:36px 5vw;text-align:center;color:var(--muted);font-size:.85rem;border-top:2px solid var(--urushi)}
+
+@media(max-width:680px){
+  nav ul{gap:18px}
+  .timeline{border-left:0;border-right:0}
+  .post{padding:20px 5vw}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="index.html">工芸帖</a>
+  <nav aria-label="メインメニュー">
+    <ul>
+      <li><a href="index.html">ホーム</a></li>
+      <li><a href="blog.html" aria-current="page">ブログ</a></li>
+      <li><a href="gallery.html">ギャラリー</a></li>
+      <li><a href="about.html">このサイトについて</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <div class="page-title">
+    <h1>ブログ</h1>
+    <p class="lead">勉強の進捗を短く記録しています。</p>
+  </div>
+
+  <div class="timeline">
+    <!-- 新しい投稿は一番上に追加してください -->
+    <article class="post">
+      <time datetime="2026-10-19">2026.10.19</time>
+      <p>漆の塗り重ねの工程を調べた。下地、中塗り、上塗りで何度も研ぐのが大変そう。</p>
+    </article>
+
+    <article class="post">
+      <time datetime="2026-10-18">2026.10.18</time>
+      <p>九谷焼の五彩について読んだ。色の名前を覚えたい。</p>
+    </article>
+
+    <article class="post">
+      <time datetime="2026-10-17">2026.10.17</time>
+      <p>伝統的工芸品の指定条件を整理した。</p>
+    </article>
+
+    <article class="post">
+      <time datetime="2026-10-16">2026.10.16</time>
+      <p>友禅染の工程をざっくり調べた。糊で防染するところが面白い。</p>
+    </article>
+  </div>
+</main>
+
+<footer>© 2026 工芸帖</footer>
+
+</body>
+</html>
