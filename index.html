@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>工芸帖 | 伝統工芸の勉強ノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#000;
+  --ink:#16110f;
+  --urushi:#9e1b17;
+  --urushi-deep:#5e0f0d;
+  --urushi-hi:#d9473b;
+  --paper:#eadfd2;
+  --muted:#a89a8c;
+  --font:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--paper);font-family:var(--font);line-height:1.9;letter-spacing:.04em}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--urushi-hi);outline-offset:4px}
+
+/* header */
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px 32px;padding:20px 5vw;border-bottom:2px solid var(--urushi)}
+.logo{font-size:1.4rem;font-weight:800;letter-spacing:.2em}
+nav ul{list-style:none;display:flex;gap:28px}
+nav a{padding-bottom:2px;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{border-bottom-color:var(--urushi-hi)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;min-height:78vh;padding:56px 5vw}
+.hero-text{display:flex;justify-content:center;gap:28px}
+.hero-text h1{writing-mode:vertical-rl;font-size:clamp(3rem,8vw,6.2rem);font-weight:800;letter-spacing:.3em;line-height:1.2;color:var(--paper)}
+.hero-text p{writing-mode:vertical-rl;align-self:flex-end;color:var(--muted);font-size:1rem;letter-spacing:.25em}
+.urushi{position:relative;width:min(70vw,420px);aspect-ratio:1;margin:0 auto;border-radius:50%;
+  background:radial-gradient(circle at 32% 28%,var(--urushi-hi) 0%,var(--urushi) 28%,var(--urushi-deep) 70%,#2a0807 100%);
+  box-shadow:0 0 0 14px var(--black),0 0 0 16px var(--urushi-deep),0 30px 60px rgba(158,27,23,.35)}
+.urushi::before{content:"";position:absolute;top:12%;left:18%;width:34%;height:18%;border-radius:50%;
+  background:radial-gradient(ellipse,rgba(255,255,255,.55),rgba(255,255,255,0) 70%);transform:rotate(-32deg)}
+.urushi::after{content:"";position:absolute;inset:30%;border-radius:50%;border:2px solid rgba(0,0,0,.55)}
+
+/* sections */
+section{padding:72px 5vw;border-top:1px solid #2b2220}
+h2{font-size:1.7rem;font-weight:800;letter-spacing:.2em;margin-bottom:8px;padding-left:16px;border-left:6px solid var(--urushi)}
+.lead{color:var(--muted);margin:0 0 36px 22px}
+.wrap{max-width:960px;margin:0 auto}
+
+/* crafts list */
+.crafts{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 48px}
+.crafts li{display:flex;gap:18px;align-items:baseline;padding:18px 0;border-bottom:1px solid #2b2220}
+.crafts b{font-size:1.25rem;font-weight:600;min-width:4.5em;color:var(--urushi-hi)}
+.crafts span{color:var(--muted);font-size:.95rem}
+
+/* blog preview */
+.posts{list-style:none;max-width:640px}
+.posts li{padding:20px 0;border-bottom:1px solid #2b2220}
+.posts time{display:block;color:var(--urushi-hi);font-size:.9rem}
+.more{display:inline-block;margin-top:28px;padding:10px 28px;background:var(--urushi);color:var(--paper);font-weight:600}
+.more:hover{background:var(--urushi-hi)}
+
+/* gallery preview */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.tile{aspect-ratio:3/4;display:flex;align-items:flex-end;padding:14px;color:var(--muted);font-size:.85rem;
+  background:linear-gradient(160deg,#1c1412,var(--ink));border:1px solid var(--urushi-deep)}
+
+footer{padding:36px 5vw;text-align:center;color:var(--muted);font-size:.85rem;border-top:2px solid var(--urushi)}
+
+@media(max-width:760px){
+  .hero{grid-template-columns:1fr;min-height:0;padding:40px 5vw}
+  .hero-text{order:2}
+  .hero-text h1{font-size:3rem}
+  nav ul{gap:18px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="index.html">工芸帖</a>
+  <nav aria-label="メインメニュー">
+    <ul>
+      <li><a href="index.html" aria-current="page">ホーム</a></li>
+      <li><a href="blog.html">ブログ</a></li>
+      <li><a href="gallery.html">ギャラリー</a></li>
+      <li><a href="about.html">このサイトについて</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="hero-text">
+      <h1>伝統工芸</h1>
+      <p>手でつくられてきたものを、学び、描き、記録する。</p>
+    </div>
+    <div class="urushi" role="img" aria-label="漆塗りの朱色の器"></div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>学んでいる工芸</h2>
+      <p class="lead">勉強したジャンルをここに増やしていきます。</p>
+      <ul class="crafts">
+        <li><b>漆器</b><span>木地に漆を塗り重ねる。輪島塗、会津塗など。</span></li>
+        <li><b>陶磁器</b><span>有田焼、九谷焼、備前焼など。</span></li>
+        <li><b>染織</b><span>友禅、西陣織、紬など。</span></li>
+        <li><b>金工</b><span>鋳物、鍛金、彫金など。</span></li>
+        <li><b>木竹工</b><span>箱根寄木細工、竹籠など。</span></li>
+        <li><b>和紙</b><span>楮を漉く。越前和紙、美濃和紙など。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>勉強ブログ</h2>
+      <p class="lead">日々の進捗を短く記録しています。</p>
+      <ul class="posts">
+        <li><time datetime="2026-10-19">2026.10.19</time>漆の塗り重ねの工程を調べた。下地、中塗り、上塗りで何度も研ぐのが大変そう。</li>
+        <li><time datetime="2026-10-18">2026.10.18</time>九谷焼の五彩について読んだ。色の名前を覚えたい。</li>
+        <li><time datetime="2026-10-17">2026.10.17</time>伝統的工芸品の指定条件を整理した。</li>
+      </ul>
+      <a class="more" href="blog.html">ブログをもっと読む</a>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>ギャラリー</h2>
+      <p class="lead">工芸をテーマにした漫画やイラストを載せていきます。</p>
+      <div class="tiles">
+        <a class="tile" href="gallery.html">作品を追加予定</a>
+        <a class="tile" href="gallery.html">作品を追加予定</a>
+        <a class="tile" href="gallery.html">作品を追加予定</a>
+        <a class="tile" href="gallery.html">作品を追加予定</a>
+      </div>
+      <a class="more" href="gallery.html">ギャラリーを見る</a>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 工芸帖</footer>
+
+</body>
+</html>
