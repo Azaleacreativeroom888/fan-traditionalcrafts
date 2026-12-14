@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>伝統工芸一覧メモ | 工芸帖</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#000;
+  --ink:#16110f;
+  --urushi:#9e1b17;
+  --urushi-deep:#5e0f0d;
+  --urushi-hi:#d9473b;
+  --paper:#eadfd2;
+  --muted:#a89a8c;
+  --font:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--black);color:var(--paper);font-family:var(--font);line-height:1.9;letter-spacing:.04em}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--urushi-hi);outline-offset:4px}
+
+/* header */
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px 32px;padding:20px 5vw;border-bottom:2px solid var(--urushi)}
+.logo{font-size:1.4rem;font-weight:800;letter-spacing:.2em}
+nav ul{list-style:none;display:flex;gap:28px}
+nav a{padding-bottom:2px;border-bottom:2px solid transparent}
+nav a:hover{border-bottom-color:var(--urushi-hi)}
+
+/* layout */
+.wrap{max-width:960px;margin:0 auto;padding:0 5vw}
+.page-title{padding:56px 0 8px}
+h1{font-size:1.9rem;font-weight:800;letter-spacing:.2em;padding-left:16px;border-left:6px solid var(--urushi)}
+.lead{color:var(--muted);margin:8px 0 0 22px}
+.toc{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 0 22px;list-style:none}
+.toc a{display:block;padding:4px 16px;border:1px solid var(--urushi-deep)}
+.toc a:hover{border-color:var(--urushi-hi)}
+section{padding:48px 0 0}
+h2{font-size:1.3rem;font-weight:800;letter-spacing:.2em;margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid var(--urushi-deep)}
+
+/* table */
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;vertical-align:top;padding:14px 12px;border-bottom:1px solid #2b2220}
+thead th{font-size:.85rem;font-weight:600;color:var(--urushi-hi);border-bottom:2px solid var(--urushi)}
+tbody th{font-size:1.05rem;font-weight:600;white-space:nowrap;width:9em}
+td.place{width:13em;color:var(--muted)}
+tbody tr:hover{background:var(--ink)}
+
+.back{display:inline-block;margin:56px 0 72px;padding:8px 20px;border:1px solid var(--urushi-deep);color:var(--muted);font-size:.9rem}
+.back:hover{border-color:var(--urushi-hi);color:var(--paper)}
+
+footer{padding:36px 5vw;text-align:center;color:var(--muted);font-size:.85rem;border-top:2px solid var(--urushi)}
+
+@media(max-width:680px){
+  nav ul{gap:18px}
+  thead{position:absolute;left:-9999px}
+  table,tbody,tr,th,td{display:block;width:auto}
+  tbody tr{padding:14px 4px;border-bottom:1px solid #2b2220}
+  tbody th,td{padding:2px 0;border:0}
+  tbody th{white-space:normal;width:auto}
+  td.place::before{content:"盛んな場所：";color:var(--urushi-hi)}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="index.html">工芸帖</a>
+  <nav aria-label="メインメニュー">
+    <ul>
+      <li><a href="index.html">ホーム</a></li>
+      <li><a href="blog.html">ブログ</a></li>
+      <li><a href="gallery.html">ギャラリー</a></li>
+      <li><a href="about.html">このサイトについて</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="wrap">
+  <div class="page-title">
+    <h1>伝統工芸一覧メモ</h1>
+    <p class="lead">学んだ伝統工芸を、名前・盛んな場所・解説でまとめています。</p>
+    <ul class="toc">
+      <li><a href="#shikki">漆器</a></li>
+      <li><a href="#toji">陶磁器</a></li>
+      <li><a href="#senshoku">染織</a></li>
+      <li><a href="#kinko">金工</a></li>
+      <li><a href="#mokuchiku">木竹工</a></li>
+      <li><a href="#washi">和紙</a></li>
+    </ul>
+  </div>
+
+  <section id="shikki">
+    <h2>漆器</h2>
+    <table>
+      <thead><tr><th>名前</th><th>盛んな場所</th><th>解説</th></tr></thead>
+      <tbody>
+        <tr><th>輪島塗</th><td class="place">石川県輪島市</td><td>地の粉（珪藻土を焼いて粉にしたもの）を使った丈夫な下地が特徴。蒔絵や沈金などの加飾で知られる。</td></tr>
+        <tr><th>会津塗</th><td class="place">福島県会津若松市</td><td>木地づくりから加飾まで分業で行われる。花鳥などを描く会津絵や、鉄錆絵などの技法がある。</td></tr>
+        <tr><th>津軽塗</th><td class="place">青森県弘前市</td><td>色漆を何度も塗り重ねたあと、研いで模様を出す。代表的な唐塗は斑点のような模様になる。</td></tr>
+        <tr><th>山中漆器</th><td class="place">石川県加賀市</td><td>ろくろで木を挽く技術が高く、薄くて丈夫な木地が特徴。お椀などの丸い器が多い。</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="toji">
+    <h2>陶磁器</h2>
+    <table>
+      <thead><tr><th>名前</th><th>盛んな場所</th><th>解説</th></tr></thead>
+      <tbody>
+        <tr><th>有田焼</th><td class="place">佐賀県有田町</td><td>日本で初めて磁器が焼かれた産地。白い磁肌に、藍色の染付や華やかな色絵を施す。</td></tr>
+        <tr><th>九谷焼</th><td class="place">石川県南部（金沢市・小松市・加賀市など）</td><td>赤・黄・緑・紫・紺青の五彩を使った、力強く大胆な絵付けが特徴。</td></tr>
+        <tr><th>備前焼</th><td class="place">岡山県備前市</td><td>釉薬を使わず、高温でじっくり焼き締める。土の色や窯の中の炎による模様が自然にできる。</td></tr>
+        <tr><th>益子焼</th><td class="place">栃木県益子町</td><td>ぽってりと厚みのある素朴な風合いが魅力。普段使いの食器として親しまれている。</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="senshoku">
+    <h2>染織</h2>
+    <table>
+      <thead><tr><th>名前</th><th>盛んな場所</th><th>解説</th></tr></thead>
+      <tbody>
+        <tr><th>京友禅</th><td class="place">京都府京都市</td><td>糊で模様の輪郭を描いて染め分ける、防染の技法。絵画のように繊細で華やかな柄が特徴。</td></tr>
+        <tr><th>西陣織</th><td class="place">京都府京都市（西陣地区）</td><td>先に糸を染めてから織る、先染めの織物。金銀糸を使った豪華な帯などが作られる。</td></tr>
+        <tr><th>大島紬</th><td class="place">鹿児島県奄美大島</td><td>糸を泥で染める泥染めと、絣（かすり）の模様が特徴。軽くて丈夫な絹織物。</td></tr>
+        <tr><th>結城紬</th><td class="place">茨城県結城市・栃木県小山市</td><td>真綿から手で紡いだ糸を使い、手織りで仕上げる。軽くてやわらかい着心地。</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="kinko">
+    <h2>金工</h2>
+    <table>
+      <thead><tr><th>名前</th><th>盛んな場所</th><th>解説</th></tr></thead>
+      <tbody>
+        <tr><th>南部鉄器</th><td class="place">岩手県盛岡市・奥州市</td><td>鉄を溶かして型に流し込む鋳物。鉄瓶や急須などが有名で、表面の細かな粒状の模様が特徴。</td></tr>
+        <tr><th>高岡銅器</th><td class="place">富山県高岡市</td><td>銅や真鍮などを型に流し込んで作る鋳物。仏具や花器、置物などが作られている。</td></tr>
+        <tr><th>燕鎚起銅器</th><td class="place">新潟県燕市</td><td>一枚の銅板を、鎚で叩いて少しずつ立体にしていく。やかんや湯のみなどが作られる。</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="mokuchiku">
+    <h2>木竹工</h2>
+    <table>
+      <thead><tr><th>名前</th><th>盛んな場所</th><th>解説</th></tr></thead>
+      <tbody>
+        <tr><th>箱根寄木細工</th><td class="place">神奈川県箱根町</td><td>色や木目の違う木を組み合わせて、幾何学模様を作る。からくり箱でも知られている。</td></tr>
+        <tr><th>駿河竹千筋細工</th><td class="place">静岡県静岡市</td><td>細く削った竹ひごを使い、鳥かごや花かごなどを組み上げる。繊細な曲線が美しい。</td></tr>
+        <tr><th>大館曲げわっぱ</th><td class="place">秋田県大館市</td><td>秋田杉の薄い板を曲げて作る、お弁当箱などの木の器。木の香りがして、ご飯がおいしく保たれると言われる。</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="washi">
+    <h2>和紙</h2>
+    <table>
+      <thead><tr><th>名前</th><th>盛んな場所</th><th>解説</th></tr></thead>
+      <tbody>
+        <tr><th>越前和紙</th><td class="place">福井県越前市</td><td>長い歴史があり、書画用紙や襖紙、美術用の紙など、種類が多い産地。</td></tr>
+        <tr><th>美濃和紙</th><td class="place">岐阜県美濃市</td><td>薄くて丈夫な紙で、障子紙などに使われる。本美濃紙は、ユネスコ無形文化遺産に登録された手漉和紙の一つ。</td></tr>
+        <tr><th>土佐和紙</th><td class="place">高知県</td><td>極めて薄い典具帖紙で知られる。文化財の修復にも使われている。</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <a class="back" href="gallery.html">← ギャラリーに戻る</a>
+</main>
+
+<footer>© 2026 工芸帖</footer>
+
+</body>
+</html>
