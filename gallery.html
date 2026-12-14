@@ -36,6 +36,13 @@ nav a:hover,nav a[aria-current]{border-bottom-color:var(--urushi-hi)}
 h1{font-size:1.9rem;font-weight:800;letter-spacing:.2em;padding-left:16px;border-left:6px solid var(--urushi)}
 .lead{color:var(--muted);margin:8px 0 0 22px}
 
+/* link box */
+.linkbox{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:24px 0 8px 22px;padding:18px 24px;background:var(--ink);border:1px solid var(--urushi-deep);border-left:6px solid var(--urushi);transition:border-color .2s,background .2s}
+.linkbox:hover{border-color:var(--urushi-hi);background:#1f1613}
+.linkbox b{display:block;font-size:1.1rem;font-weight:600;letter-spacing:.12em}
+.linkbox span{display:block;font-size:.85rem;color:var(--muted)}
+.linkbox i{font-style:normal;color:var(--urushi-hi);font-size:1.6rem}
+
 /* filter */
 .filter{display:flex;gap:10px;margin:20px 0 32px 22px;flex-wrap:wrap}
 .filter button{font:inherit;letter-spacing:.1em;padding:6px 20px;background:transparent;color:var(--paper);border:1px solid var(--urushi-deep);cursor:pointer}
@@ -80,6 +87,11 @@ footer{padding:36px 5vw;text-align:center;color:var(--muted);font-size:.85rem;bo
     <h1>ギャラリー</h1>
     <p class="lead">工芸をテーマにした漫画とイラストです。</p>
   </div>
+
+  <a class="linkbox" href="report1.html">
+    <div><b>伝統工芸一覧メモ</b><span>学んだ伝統工芸をジャンルごとにまとめています。</span></div>
+    <i>›</i>
+  </a>
 
   <div class="filter" role="group" aria-label="作品の絞り込み">
     <button type="button" data-filter="all" aria-pressed="true">すべて</button>
