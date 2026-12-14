@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ギャラリー | 工芸帖</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#000;
+  --ink:#16110f;
+  --urushi:#9e1b17;
+  --urushi-deep:#5e0f0d;
+  --urushi-hi:#d9473b;
+  --paper:#eadfd2;
+  --muted:#a89a8c;
+  --font:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--black);color:var(--paper);font-family:var(--font);line-height:1.9;letter-spacing:.04em}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--urushi-hi);outline-offset:4px}
+
+/* header */
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px 32px;padding:20px 5vw;border-bottom:2px solid var(--urushi)}
+.logo{font-size:1.4rem;font-weight:800;letter-spacing:.2em}
+nav ul{list-style:none;display:flex;gap:28px}
+nav a{padding-bottom:2px;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{border-bottom-color:var(--urushi-hi)}
+
+/* page title */
+.wrap{max-width:1040px;margin:0 auto;padding:0 5vw}
+.page-title{padding:56px 0 24px}
+h1{font-size:1.9rem;font-weight:800;letter-spacing:.2em;padding-left:16px;border-left:6px solid var(--urushi)}
+.lead{color:var(--muted);margin:8px 0 0 22px}
+
+/* filter */
+.filter{display:flex;gap:10px;margin:20px 0 32px 22px;flex-wrap:wrap}
+.filter button{font:inherit;letter-spacing:.1em;padding:6px 20px;background:transparent;color:var(--paper);border:1px solid var(--urushi-deep);cursor:pointer}
+.filter button:hover{border-color:var(--urushi-hi)}
+.filter button[aria-pressed="true"]{background:var(--urushi);border-color:var(--urushi)}
+
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:24px;margin-bottom:80px}
+.work{display:block}
+.work[hidden]{display:none}
+.frame{aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,#1c1412,var(--ink));border:1px solid var(--urushi-deep);color:var(--muted);font-size:.85rem;overflow:hidden;transition:border-color .2s}
+.frame img{width:100%;height:100%;object-fit:cover;display:block}
+.work:hover .frame{border-color:var(--urushi-hi)}
+.work h2{font-size:1rem;font-weight:600;margin-top:10px;letter-spacing:.08em}
+.work .meta{font-size:.82rem;color:var(--muted)}
+.work .meta b{color:var(--urushi-hi);font-weight:600;margin-right:8px}
+
+footer{padding:36px 5vw;text-align:center;color:var(--muted);font-size:.85rem;border-top:2px solid var(--urushi)}
+
+@media(max-width:680px){
+  nav ul{gap:18px}
+  .grid{grid-template-columns:repeat(2,1fr);gap:16px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="index.html">工芸帖</a>
+  <nav aria-label="メインメニュー">
+    <ul>
+      <li><a href="index.html">ホーム</a></li>
+      <li><a href="blog.html">ブログ</a></li>
+      <li><a href="gallery.html" aria-current="page">ギャラリー</a></li>
+      <li><a href="about.html">このサイトについて</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="wrap">
+  <div class="page-title">
+    <h1>ギャラリー</h1>
+    <p class="lead">工芸をテーマにした漫画とイラストです。</p>
+  </div>
+
+  <div class="filter" role="group" aria-label="作品の絞り込み">
+    <button type="button" data-filter="all" aria-pressed="true">すべて</button>
+    <button type="button" data-filter="manga" aria-pressed="false">漫画</button>
+    <button type="button" data-filter="illust" aria-pressed="false">イラスト</button>
+  </div>
+
+  <!--
+    作品の追加方法:
+    <figure class="work"> ブロックをコピーし、data-type を manga か illust にして、
+    <div class="frame"> の中身を <img src="画像のパス" alt="作品の説明"> に置き換えてください。
+  -->
+  <div class="grid">
+    <figure class="work" data-type="manga">
+      <div class="frame">画像を追加予定</div>
+      <figcaption><h2>作品タイトル</h2><p class="meta"><b>漫画</b>2026.10</p></figcaption>
+    </figure>
+    <figure class="work" data-type="illust">
+      <div class="frame">画像を追加予定</div>
+      <figcaption><h2>作品タイトル</h2><p class="meta"><b>イラスト</b>2026.10</p></figcaption>
+    </figure>
+    <figure class="work" data-type="illust">
+      <div class="frame">画像を追加予定</div>
+      <figcaption><h2>作品タイトル</h2><p class="meta"><b>イラスト</b>2026.09</p></figcaption>
+    </figure>
+    <figure class="work" data-type="manga">
+      <div class="frame">画像を追加予定</div>
+      <figcaption><h2>作品タイトル</h2><p class="meta"><b>漫画</b>2026.09</p></figcaption>
+    </figure>
+  </div>
+</main>
+
+<footer>© 2026 工芸帖</footer>
+
+<script>
+document.querySelectorAll('.filter button').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var f=btn.dataset.filter;
+    document.querySelectorAll('.filter button').forEach(function(b){b.setAttribute('aria-pressed',b===btn)});
+    document.querySelectorAll('.work').forEach(function(w){w.hidden=(f!=='all'&&w.dataset.type!==f)});
+  });
+});
+</script>
+
+</body>
+</html>
